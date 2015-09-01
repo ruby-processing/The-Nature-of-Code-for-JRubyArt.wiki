@@ -1,7 +1,13 @@
 ### In ruby everything is an object including numeric values
 Processing provides degrees(val) and radians(val) as convenience methods, in ruby-processing [Numeric][] has been extended to provide:-
-* val.degrees (eg PI.degrees)
-* val.radians (eg 80.radians)
+* `val.degrees` (eg `PI.degrees`)
+* `val.radians` (eg `80.radians`)
+
+### PVector is replaced by Vec2D and Vec3D
+* `Vec2D.new(x, y)` ( _instead of_ `new PVector(x,y)` _if coming from processing_ )
+* `vec.normalize` returns a normalized copy of `vec`
+* `vec.normalize!` returns `vec` which has been normalized
+* the `add`, `subtract`, `multiply` and `divide` operations of PVector are replaced by `+`, `-`, `*` and `/`
 
 ### Library loading
 
