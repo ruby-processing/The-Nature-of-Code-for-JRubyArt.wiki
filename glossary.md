@@ -3,13 +3,6 @@ Processing provides degrees(val) and radians(val) as convenience methods, in rub
 * val.degrees (eg PI.degrees)
 * val.radians (eg 80.radians)
 
-
-### The [Range][] class has been similary extended to provide the clip method
-Usage `val = (0...width).clip val` where val is the value you want to constrain, this function is used to implement the processing `val = constrain(lower, upper, val)` functionality. Often it may be more convenient to use clip instead _in JRubyArt_.
-* `map1d(val, range_in, range_out)` works like processings `map(val, start_in, end_in, start_out, end_out)` it just uses ranges instead of discrete values. The processing version is still available, and should not get confused with ruby `map` function.
-
-NB: ruby Range is not just for numbers see this [example][].
-
 ### Library loading
 
 * `load_library :hilbert`
